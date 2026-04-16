@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic
+google-genai>=0.5.0
+python-dotenv
+requests
